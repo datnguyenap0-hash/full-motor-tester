@@ -1,0 +1,25 @@
+<xml xmlns="https://developers.google.com/blockly/xml"><variables><variable id="B?ubx`V1@Bm(}a.)Bcu1">motorSpeed</variable></variables><block type="device_forever" id="I4{0H=,lIF=e(x1rvhB3" x="0" y="0"><statement name="HANDLER"><block type="device_show_leds" id="$WZYsY^#Mn^mQil6|Up,"><field name="LEDS">`
+        . . # . . 
+        . . # . . 
+        # . # . # 
+        . # # # . 
+        . . # . .
+        `</field><next><block type="motion_drive_straight" id="F*lvzrmu#=Td5g[}kP!5"><value name="speed"><block type="variables_get" id="8A/[I{~:vq^%n,PhG_9L"><field name="VAR" id="B?ubx`V1@Bm(}a.)Bcu1">motorSpeed</field></block></value><next><block type="device_pause" id="/9r[lsM}l4$H*a$Z4V5!"><value name="pause"><shadow type="math_number" id="*rGgVV]kUr.pPfVRZuzs"><field name="NUM">2000</field></shadow></value><next><block type="device_show_leds" id="f-1Md*}+:qt`-~1+p`[5"><field name="LEDS">`
+        . . # . . 
+        . . . # . 
+        # # # # # 
+        . . . # . 
+        . . # . .
+        `</field><next><block type="motion_turn_left" id="a%2?:@0?Rn7JdoVg|uBp"><value name="speed"><block type="variables_get" id="4$(I7ERI1uk$IB*3WPX!"><field name="VAR" id="B?ubx`V1@Bm(}a.)Bcu1">motorSpeed</field></block></value><next><block type="device_pause" id="69|+I2qRmk{fh@dF8_N,"><value name="pause"><shadow type="math_number" id="C(cRAh,JsMEO=n-M=Yra"><field name="NUM">2000</field></shadow></value><next><block type="device_show_leds" id="/^HQVF28J:JFJEytq5zL"><field name="LEDS">`
+        . . # . . 
+        . # . . . 
+        # # # # # 
+        . # . . . 
+        . . # . .
+        `</field><next><block type="motion_turn_right" id="#eOE=o|C5Nty]zRyASHo"><value name="speed"><block type="variables_get" id="/Fe5,lS-P6-?]Mhn(?|1"><field name="VAR" id="B?ubx`V1@Bm(}a.)Bcu1">motorSpeed</field></block></value><next><block type="device_pause" id="C[7{`,hjNzaJWgaqtT!^"><value name="pause"><shadow type="math_number" id="H_H{}KX)Rg.pS_kmYf:/"><field name="NUM">2000</field></shadow></value><next><block type="device_show_leds" id="~h4sO+y9W0Gh0-%#]r~9"><field name="LEDS">`
+        # . . . . 
+        . # . # . 
+        . . # . . 
+        . # . # . 
+        # . . . #
+        `</field><next><block type="motion_stop" id="frXg+zYua#DxL`dZoHL#"><next><block type="device_pause" id="qO/0_(4?`2h=Z@G?aFI#"><value name="pause"><shadow type="math_number" id="Pm:h6T`H}*BFHJHg^{~1"><field name="NUM">2000</field></shadow></value></block></next></block></next></block></next></block></next></block></next></block></next></block></next></block></next></block></next></block></next></block></next></block></statement></block><block type="pxt-on-start" id=",kQnaxjgmn}Q)+*jI-w8" x="420" y="0"><statement name="HANDLER"><block type="variables_set" id="nU10rX$0T81IO]Bgf^*H"><field name="VAR" id="B?ubx`V1@Bm(}a.)Bcu1">motorSpeed</field><value name="VALUE"><shadow type="math_number" id="-2|WNw+Xq!/-08YISu]:"><field name="NUM">50</field></shadow></value></block></statement></block></xml>
